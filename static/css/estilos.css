@@ -452,5 +452,38 @@ body {
     border: 1px solid #ffcaca;
 }
 
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
 
+.lista-tareas {
+    margin-top: 25px;
+}
+
+.lista-tareas > p {
+    color: #75658f;
+    margin: 10px 0 20px;
+}
+
+.tarea {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+}
+
+.informacion-tarea {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .estadisticas {
+        grid-template-columns: 1fr;
+    }
 }
